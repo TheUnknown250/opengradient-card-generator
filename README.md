@@ -1,8 +1,8 @@
-# OpenGradient Card Generator
+ OpenGradient Card Generator
 
 A modern, beautiful web application for generating premium OpenGradient community member cards.
 
-## 🚀 Features
+ Features
 
 - **Next.js 14+ App Router** - Latest Next.js with TypeScript
 - **TailwindCSS** - Utility-first CSS framework
@@ -15,7 +15,7 @@ A modern, beautiful web application for generating premium OpenGradient communit
 - **Profile Picture Upload** - Circular profile picture with glow effects
 - **Download Functionality** - Download generated cards as PNG
 
-## 📋 Role Hierarchy (Lowest to Highest)
+ Role Hierarchy (Lowest to Highest)
 
 1. Quant Catalyst
 2. Quantling
@@ -30,7 +30,7 @@ A modern, beautiful web application for generating premium OpenGradient communit
 11. OG
 12. Alpha OG
 
-## 🛠️ Tech Stack
+ Tech Stack
 
 - **Framework**: Next.js 14+
 - **Language**: TypeScript
@@ -39,7 +39,7 @@ A modern, beautiful web application for generating premium OpenGradient communit
 - **Icons**: Lucide React
 - **Canvas API**: HTML5 Canvas for card generation
 
-## 📦 Installation
+ Installation
 
 ```bash
 # Install dependencies
@@ -55,9 +55,9 @@ npm run build
 npm start
 ```
 
-## 🎨 Features Breakdown
+ Features Breakdown
 
-### Card Generation
+ Card Generation
 - Gradient backgrounds based on highest role
 - Abstract wave patterns
 - Particle effects
@@ -66,7 +66,7 @@ npm start
 - OpenGradient logos in all corners
 - Community member footer
 
-### UI/UX
+ UI/UX
 - Smooth fade-in animations
 - Glassmorphism effects
 - Responsive design
@@ -75,7 +75,7 @@ npm start
 - Real-time preview
 - Gradient buttons
 
-## 🎯 Usage
+Usage
 
 1. Enter your username
 2. Select your roles (multiple selection allowed)
@@ -83,7 +83,7 @@ npm start
 4. Click "Generate Card"
 5. Download your premium card!
 
-## 📱 Responsive Design
+ Responsive Design
 
 The application is fully responsive and works on:
 - Desktop (1920px+)
@@ -91,21 +91,21 @@ The application is fully responsive and works on:
 - Tablet (768px - 1024px)
 - Mobile (320px - 768px)
 
-## 🎨 Customization
+ Customization
 
 The card colors automatically adjust based on your highest-ranked role:
 - Each role has unique gradient colors
 - Glow effects match role theme
 - Background adapts to role colors
 
-## 📄 License
+ License
 
 Created for the OpenGradient community.
 
-## 🤝 Contributing
+ Contributing
 
 This is a community project. Feel free to suggest improvements!
 
 ---
 
-Built with ❤️ for the OpenGradient Community
+Built by Pharst for the OpenGradient Community
